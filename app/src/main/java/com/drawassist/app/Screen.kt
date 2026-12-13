@@ -203,7 +203,7 @@ private fun Controls(vm: DrawViewModel, onPick: () -> Unit) {
                 Text("Chọn ảnh")
             }
             Spacer(Modifier.weight(1f))
-            FilledIconToggleButton(checked = vm.locked, onCheckedChange = { vm.setLocked(it) }) {
+            FilledIconToggleButton(checked = vm.locked, onCheckedChange = { vm.changeLock(it) }) {
                 Icon(if (vm.locked) Icons.Default.Lock else Icons.Default.LockOpen, "Khoá vị trí")
             }
             FilledIconToggleButton(checked = vm.gridOn, onCheckedChange = { vm.gridOn = it }) {

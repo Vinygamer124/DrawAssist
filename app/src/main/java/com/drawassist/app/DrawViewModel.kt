@@ -107,7 +107,7 @@ class DrawViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     // ---- khoá / chỉnh tay ----
-    fun setLocked(v: Boolean) {
+    fun changeLock(v: Boolean) {
         if (v && region() == null) { message = "Chưa dò thấy trang vở để khoá"; return }
         locked = v
         if (!v) { manualRegion = null; editing = false; rejects = 0 }
