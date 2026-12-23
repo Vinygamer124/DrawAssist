@@ -12,5 +12,5 @@ chọn ảnh → camera dò trang tập vẽ → ảnh được đặt khớp v�
 
 ## Build
 - Android Studio: mở thư mục, Sync, Run (cần Gradle 8.9+, JDK 17).
-- GitHub Actions: `.github/workflows/build.yml` build `assembleDebug`, APK nằm ở Artifacts.
+- GitHub Actions: `.github/workflows/build.yml` build `assembleRelease`, APK nằm ở Artifacts.
 - Chữ ký cố định `app/drawassist.keystore` (mật khẩu `drawassist`) -> cài đè được giữa các bản build.
